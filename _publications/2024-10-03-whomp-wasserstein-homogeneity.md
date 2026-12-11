@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2024-10-03-whomp-wasserstein-homogeneity/
 excerpt: "We introduce WHOMP, a Wasserstein-homogeneity optimality principle for subgroup splitting in comparative experiments (clinical trials, social experiments, and A/B tests). The method yields interpretable criteria, efficient estimators, and strong empirical gains over random partitioning, covariate-adaptive randomization, rerandomization, and anti-clustering baselines."
 date: 2024-10-03
-venue: "Under review (Journal of the American Statistical Association)"
+venue: "Under review"
 paperurl: "https://arxiv.org/pdf/2409.18504"
 codeurl: ""
 slidesurl: ""
