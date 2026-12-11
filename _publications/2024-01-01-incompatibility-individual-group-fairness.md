@@ -1,7 +1,7 @@
 ---
 title: "On the (In)Compatibility between Individual and Group Fairness"
 collection: publications
-category: manuscripts
+category: papers
 permalink: /publication/2024-01-01-incompatibility-individual-group-fairness/
 excerpt: "We analyze fundamental tensions between individual and group fairness notions, clarifying when they can or cannot be simultaneously satisfied and what trade-offs are unavoidable."
 date: 2024-01-01
