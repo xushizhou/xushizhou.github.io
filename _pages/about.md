@@ -46,7 +46,8 @@ Optional job-market announcement. Uncomment and tailor if applicable:
 
 {% capture notice_text %}
 **Recent news**
-- **September 2026:** *On the (In)Compatibility between Group Fairness and Individual Fairness* was accepted for publication in the **SIAM Journal on Mathematics of Data Science**.
+- **November 2026:** *Separation-Utility Pareto Frontier: An Information-Theoretic Characterization* was accepted for publication in the **Transactions on Machine Learning Research**.
+- **September 2026:** *On the (In)Compatibility between Group Fairness and Individual Fairness* was published in the **SIAM Journal on Mathematics of Data Science**.
 - **August 2026:** Our paper, [*Multi-resolution enhancement for full-spectrum neural representations*](https://www.nature.com/articles/s42256-026-01287-9), was published in **Nature Machine Intelligence**.
 - **July 2026:** I joined **Stanford University and SLAC National Accelerator Laboratory** to work on mathematical foundations of AI for computational quantum physics.
 {% endcapture %}
@@ -74,7 +75,7 @@ Across these areas, I work from mathematical principles to implementable algorit
 
 - **Shizhou Xu** and Thomas Strohmer.  
   [*On the (In)Compatibility between Group Fairness and Individual Fairness*](https://arxiv.org/abs/2401.07174).  
-  **Accepted, SIAM Journal on Mathematics of Data Science**, 2026.
+  **SIAM Journal on Mathematics of Data Science**, 2026.
 
 - Yuan Ni, Zhantao Chen, **Shizhou Xu**, et al.  
   [*Multi-resolution enhancement for full-spectrum neural representations*](https://www.nature.com/articles/s42256-026-01287-9).  
@@ -86,11 +87,11 @@ Across these areas, I work from mathematical principles to implementable algorit
 
 - **Shizhou Xu** and Thomas Strohmer.  
   [*WHOMP: Optimizing Randomized Controlled Trials via Wasserstein Homogeneity*](https://arxiv.org/abs/2409.18504).  
-  **CPAL Spotlight, ICLR Workshop**, 2025.
+  **ICLR Workshop**, 2025.
 
 - **Shizhou Xu** and Thomas Strohmer.  
   [*Machine Unlearning via Information Theoretic Regularization*](https://arxiv.org/abs/2502.05684).  
-  Preprint, 2025; revised 2026.
+  Under review, 2026.
 
 [View all publications &rarr;](/publications/)
 
