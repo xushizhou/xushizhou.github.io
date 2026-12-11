@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2025-01-01-machine-unlearning-information-theoretic-regularization/
 excerpt: "We develop information-theoretic regularization principles for machine unlearning, aiming to remove targeted information while maintaining general utility and enabling principled evaluation."
 date: 2025-01-01
-venue: "Manuscript"
+venue: "Under review"
 paperurl: "https://arxiv.org/abs/2502.05684"
 codeurl: ""
 slidesurl: /files/AIM2026_Unlearning.pdf
