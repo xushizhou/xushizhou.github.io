@@ -7,7 +7,7 @@ excerpt: "We analyze fundamental tensions between individual and group fairness 
 date: 2024-01-01
 venue: "SIAM Journal on Mathematics of Data Science — SIMODS"
 preprinturl: "https://arxiv.org/pdf/2401.07174"
-papergirl: "https://epubs.siam.org/doi/abs/10.1137/24M1632930?journalCode=sjmdaq"
+paperurl: "https://epubs.siam.org/doi/abs/10.1137/24M1632930?journalCode=sjmdaq"
 codeurl: "https://github.com/xushizhou/Compatibility-Group-Individual-Fairness"
 slidesurl: ""
 citation: 'Shizhou Xu, Thomas Strohmer. (2024). “On the (In)Compatibility between Individual and Group Fairness.” <i>Under review at SIAM Journal on Mathematics of Data Science</i>.'

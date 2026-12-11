@@ -77,8 +77,10 @@ author:
 publication_category:
   books:
     title: 'Books'
+  papers:
+    title: 'Journal Articles'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Preprints and Manuscripts'
   conferences:
     title: 'Conference Papers'
 

@@ -1,0 +1,28 @@
+{% assign publication = include.publication %}
+{% assign publication_citation = publication.citation | default: "" | strip %}
+{% if publication_citation != "" %}
+  <p>Recommended citation: {{ publication_citation }}</p>
+{% endif %}
+
+{% assign resource_fields = "paperurl,preprinturl,codeurl,openreview,slidesurl" | split: "," %}
+{% assign resource_shown = false %}
+{% capture publication_links %}
+  {% for resource_field in resource_fields %}
+    {% assign resource_url = publication[resource_field] | default: "" | strip %}
+    {% if resource_url != "" %}
+      {% case resource_field %}
+        {% when "paperurl" %}{% assign resource_label = "Paper" %}
+        {% when "preprinturl" %}{% assign resource_label = "Preprint" %}
+        {% when "codeurl" %}{% assign resource_label = "Code" %}
+        {% when "openreview" %}{% assign resource_label = "OpenReview" %}
+        {% when "slidesurl" %}{% assign resource_label = "Slides" %}
+      {% endcase %}
+      {% if resource_shown %} | {% endif %}<a href="{{ resource_url | escape }}">{{ resource_label }}</a>
+      {% assign resource_shown = true %}
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% assign publication_links = publication_links | strip %}
+{% if publication_links != "" %}
+  <p class="publication-resources">{{ publication_links }}</p>
+{% endif %}
