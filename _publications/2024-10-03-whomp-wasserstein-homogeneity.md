@@ -9,7 +9,7 @@ venue: "Under review"
 paperurl: "https://arxiv.org/pdf/2409.18504"
 codeurl: ""
 slidesurl: ""
-citation: 'Shizhou Xu, Thomas Strohmer. (2024). “WHOMP: Improving Upon Randomized Controlled Trials via Wasserstein Homogeneity.” <i>Under review at Journal of the American Statistical Association</i>.'
+citation: 'Shizhou Xu, Thomas Strohmer. (2024). “WHOMP: Improving Upon Randomized Controlled Trials via Wasserstein Homogeneity.” arXiv:2409.18504. Under review.'
 ---
 
 ### Summary
@@ -33,6 +33,7 @@ This paper proposes **WHOMP**, a principled criterion built on **Wasserstein hom
   title        = {WHOMP: Improving Upon Randomized Controlled Trials via Wasserstein Homogeneity},
   author       = {Xu, Shizhou and Strohmer, Thomas},
   year         = {2024},
-  note         = {Under review at Journal of the American Statistical Association},
+  note         = {Under review},
   howpublished = {arXiv preprint},
 }
+```

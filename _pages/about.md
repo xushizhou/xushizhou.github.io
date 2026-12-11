@@ -46,7 +46,7 @@ Optional job-market announcement. Uncomment and tailor if applicable:
 
 {% capture notice_text %}
 **Recent news**
-- **November 2026:** *Separation-Utility Pareto Frontier: An Information-Theoretic Characterization* was accepted for publication in the **Transactions on Machine Learning Research**.
+- **November 2026:** [*Separation-Utility Pareto Frontier: An Information-Theoretic Characterization*](https://openreview.net/forum?id=Vtulf3SPT3) was published in **Transactions on Machine Learning Research**.
 - **September 2026:** *On the (In)Compatibility between Group Fairness and Individual Fairness* was published in the **SIAM Journal on Mathematics of Data Science**.
 - **August 2026:** Our paper, [*Multi-resolution enhancement for full-spectrum neural representations*](https://www.nature.com/articles/s42256-026-01287-9), was published in **Nature Machine Intelligence**.
 - **July 2026:** I joined **Stanford University and SLAC National Accelerator Laboratory** to work on mathematical foundations of AI for computational quantum physics.
@@ -74,7 +74,7 @@ Across these areas, I work from mathematical principles to implementable algorit
 ## Selected publications
 
 - **Shizhou Xu** and Thomas Strohmer.  
-  [*On the (In)Compatibility between Group Fairness and Individual Fairness*](https://arxiv.org/abs/2401.07174).  
+  [*On the (In)Compatibility between Group Fairness and Individual Fairness*](https://epubs.siam.org/doi/10.1137/24M1632930).<br />
   **SIAM Journal on Mathematics of Data Science**, 2026.
 
 - Yuan Ni, Zhantao Chen, **Shizhou Xu**, et al.  
